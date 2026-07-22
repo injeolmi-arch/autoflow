@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 50" width="220" height="50">
+  <!-- Infinity mark -->
+  <g transform="translate(25, 25)">
+    <circle cx="-13" cy="0" r="12" fill="none" stroke="#0f0f0f" stroke-width="2.5"/>
+    <circle cx="13" cy="0" r="12" fill="none" stroke="#0f0f0f" stroke-width="2.5"/>
+    <rect x="-5" y="-8" width="10" height="16" fill="#ffffff"/>
+    <line x1="-5" y1="-7" x2="5" y2="7" stroke="#0f0f0f" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="-5" y1="7" x2="5" y2="-7" stroke="#0f0f0f" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- wordmark -->
+  <text x="52" y="21" font-family="'DM Mono', 'Courier New', monospace" font-size="18" font-weight="500" letter-spacing="-0.03em" fill="#0f0f0f">autoflow</text>
+  <text x="53" y="36" font-family="'DM Mono', 'Courier New', monospace" font-size="9" letter-spacing="0.1em" fill="#aaaaaa">N8N AUTOMATION</text>
+</svg>
